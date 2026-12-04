@@ -1,465 +1,627 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WSSL | Battery-Free Environmental Sensing</title>
-  <meta name="description" content="Turning retired smartphones into battery-free environmental sensors — energy harvesting, upcycling, and lightweight on-device processing.">
-  <!-- Open Graph -->
-  <meta property="og:title" content="WSSL | Battery-Free Environmental Sensing">
-  <meta property="og:description" content="Turning retired smartphones into battery-free environmental sensors — energy harvesting, upcycling, and lightweight on-device processing.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Scalable Battery-free Platform for Environmental Monitoring from Discarded SmartPhones">
+  <meta property="og:title" content="PhoneKintsugi | WSSL">
+  <meta property="og:description" content="A Scalable Battery-free Platform for Environmental Monitoring from Discarded SmartPhones">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="WSSL">
-  <link rel="icon" href="assets/favicon.ico">
-
-  <link rel="stylesheet" href="style.css" />
+  <meta property="og:site_name" content="Wireless and Sensor Systems Lab">
+  <meta name="theme-color" content="#F4F6F3">
+  <title>PhoneKintsugi | WSSL</title>
+  <link rel="icon" href="assets/logo-wssl.png" type="image/png">
+  <link rel="stylesheet" href="style.css?v=citation-card">
+  <link rel="preload" as="image" href="assets/tree-node-3.png" fetchpriority="high" media="(min-width: 1001px)">
+  <link rel="preload" as="image" href="assets/node-tree-new.png" fetchpriority="high" media="(max-width: 1000px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet"> -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="navbar" role="banner">
-    <div class="nav-inner container">
-      <div class="logo" onclick="scrollToAbout()" role="button" aria-label="About Wireless and Sensor Systems Lab">
-        <span class="logo-mark">
-          <img src="assets/logo-wssl.png" alt="WSSL logo">
-        </span>
-        Wireless and Sensor Systems Lab (WSSL)
-      </div>
-      <nav class="nav-links" role="navigation" aria-label="Main navigation">
-        <a href="#new">News</a>
-        <a href="#problem">Problem</a>
-        <a href="#solution">Our Approach</a>
-        <a href="#workflow">Workflow</a>
-        <a href="#results">Results</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="WSSL home">
+        <img src="assets/logo-wssl.png" width="44" height="38" alt="">
+        <span>Wireless &amp; Sensor<br>Systems Lab</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#idea">Our Idea</a>
+        <a href="#prototypes">Hardware Design</a>
+        <a href="#research">Research</a>
         <a href="#team">Team</a>
+        <button class="paper-placeholder-link" type="button" disabled aria-describedby="paper-placeholder-note">
+          Read paper <span aria-hidden="true">↗</span>
+        </button>
       </nav>
     </div>
   </header>
-  <main id="main" role="main">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="hero-label">Research Prototype · 2025</p>
-          <h1>Turning Old Smartphones into<br>Battery-Free Environmental Sensors</h1>
-          <p class="hero-subtitle">
-            We explore how a retired smartphone can continuously monitor its surroundings and send useful data — using wind and solar energy rather than its internal battery.
-          </p>
-          <div class="hero-actions">
-            <a href="#workflow" class="btn primary">See how it works</a>
-          </div>
-          <div class="hero-tags">
-            <span>Energy Harvesting</span>
-            <span>IoT</span>
-            <span>Upcycling Devices</span>
-            <span>Environmental Monitoring</span>
-          </div>
-        </div>
-        <div class="hero-card">
-          <div class="prototype-slider" aria-roledescription="carousel" aria-label="Prototype photos">
-            <div class="prototype-track">
-              <img src="assets/photo1.png" alt="Prototype photo 1" loading="eager">
-            </div>
-          <div class="hero-card-footer">
-            <p class="note">
-              This site is a visual summary of our scientific research. The prototype is real — the data and pipeline below are from our experiments.
-            </p>
-          </div>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">PhoneKintsugi</h1>
+        <p class="hero-subtitle">A Scalable Battery-free Platform for Environmental Monitoring from Discarded SmartPhones</p>
+        <p class="hero-description">A project by <a href="https://wsslab.org/">WSSLab</a></p>
+        <div class="hero-actions">
+          <a class="hero-button hero-button-primary" href="#idea">
+            Explore the Project
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <button class="hero-button hero-button-secondary" type="button" disabled>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.02c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.06-1.24-5.06-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.6 5.24-5.08 5.51.4.35.76 1.02.76 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/>
+            </svg>
+            GitHub coming soon
+          </button>
         </div>
       </div>
+      <figure class="hero-figure" role="img" aria-label="A research prototype mounted on a tree, with a large solar panel above a smartphone and electronics."></figure>
     </section>
-    <!-- section: News -->
-    <section class="lab-about-section" id="new">
-      <div class="lab-about-inner">
-        <h2 class="section-title">News</h2>
 
-        <div class="section-card">
-          <ul class="bullet-list">
-            <li>
-              <a href="https://www.asme.org/topics-resources/content/using-old-smartphones-to-monitor-nature">
-                Using Old Smartphones to Monitor Nature | ASME
-              </a>
-              <span class="badge new">NEW</span>
-            </li>
-            <li>
-              <a href="https://www.umass.edu/news/article/turning-old-smartphones-battery-free-biodegradable-ecosystem-monitors">
-                Turning Old Smartphones into Battery-free, Biodegradable Ecosystem Monitors | UMass Amherst
-              </a>
-              <!-- <span class="badge new">NEW</span> -->
-            </li>
-            <li>
-              <a href="https://www.cics.umass.edu/news/turning-smartphones-ecosystem-monitors">
-                Turning Old Smartphones into Battery-Free Biodegradable Ecosystem Monitors | Manning College of Information & Computer Sciences
-              </a>
-              <!-- <span class="badge new">NEW</span> -->
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-    <!-- section: Problem -->
-     <section class="lab-about-section" id="problem">
-      <div class="lab-about-inner">
-        <h2 class="section-title">The Problem</h2>
-
-        <div class="split">
-          <div class="section-text">
-            <p>
-              Environmental monitoring often requires <strong>dense sensor networks</strong> that are
-              expensive, power-hungry, and difficult to maintain. In many regions, replacing
-              or charging batteries is the biggest barrier to long-term deployment.
-            </p>
-            <p>
-              Meanwhile, millions of smartphones are discarded every year. Most of them still
-              have functional sensors — microphones, cameras, accelerometers — but their batteries
-              are degraded or dead.
-            </p>
-          </div>
-
-          <div class="section-card">
-            <h3>Key Challenges</h3>
-            <ul class="bullet-list">
-              <li>How can we operate sensing hardware without a traditional battery?</li>
-              <li>How much useful data can a “dead” phone still provide?</li>
-              <li>Can we build a stable, low-maintenance system from e-waste?</li>
-            </ul>
-          </div>
+    <section class="story-section section-wrap" id="idea" aria-labelledby="idea-title">
+      <div class="story-grid">
+        <h2 id="idea-title">A <mark>useful sensor</mark><br>may already <span>be in<br>your pocket.</span></h2>
+        <div class="story-copy">
+          <p>Traditional environmental sensing systems often require dedicated hardware and regular maintenance, making large-scale deployments costly. Retired smartphones offer a promising alternative, combining high-resolution cameras, computing capabilities, and wireless connectivity in a single, readily available device.</p>
+          <p>Our research explores how these devices can be repurposed into energy-efficient sensing nodes. Initial experiments with a Galaxy S5 demonstrate the feasibility of intermittent solar-powered operation without relying on the phone’s original battery.</p>
+          <a class="text-link" href="#prototypes">Meet the prototypes <span aria-hidden="true">→</span></a>
         </div>
       </div>
+      <div class="idea-notes" aria-label="Research idea in brief">
+        <div><span>Reuse</span><p>Working cameras, processors, and radios</p></div>
+        <div><span>Develop</span><p>Intermittent sensing powered by a small solar supply</p></div>
+        <div><span>Demonstrate</span><p>Linux camera capture, photo delivery, and image segmentation</p></div>
+      </div>
+      <figure class="research-figure research-figure--concept">
+        <div class="concept-effects" aria-hidden="true">
+          <svg class="concept-lora" viewBox="0 0 1180 590">
+            <path d="M -14 -3 H 1 V -9 L 14 0 L 1 9 V 3 H -14 Z">
+              <animateMotion dur="3.5s" repeatCount="indefinite" rotate="auto"
+                path="M 517 359 C 606 251, 696 199, 795 200 C 895 199, 984 237, 1080 310"/>
+              <animate attributeName="opacity" dur="3.5s" repeatCount="indefinite"
+                values="0;1;1;0" keyTimes="0;0.12;0.85;1"/>
+            </path>
+            <path opacity="0" d="M -14 -3 H 1 V -9 L 14 0 L 1 9 V 3 H -14 Z">
+              <animateMotion begin="1.2s" dur="3.5s" repeatCount="indefinite" rotate="auto"
+                path="M 876 262 C 918 244, 961 242, 995 256 C 1026 270, 1055 293, 1080 310"/>
+              <animate attributeName="opacity" begin="1.2s" dur="3.5s" repeatCount="indefinite"
+                values="0;1;1;0" keyTimes="0;0.12;0.85;1"/>
+            </path>
+          </svg>
+        </div>
+        <figcaption>
+          <a href="assets/research-figures/concept.png"><span class="sr-only">Concept diagram showing discarded phones, agent-built Linux, a solar-powered sensing node, LoRa communication, and environmental observations. </span>Open full-size figure</a>
+        </figcaption>
+      </figure>
     </section>
-    <!-- section: New -->
 
-    <!-- section: Solution -->
-    <section class="lab-about-section" id="solution">
-      <div class="lab-about-inner">
-        <div class="container split">
-          <div class="section-card">
-            <h3>Our Idea</h3>
-            <p>
-              We treat an old smartphone as a modular sensing unit powered by
-              external energy harvesting modules instead of its original battery.
-            </p>
-            <p>
-              The device captures raw environmental signals — such as light, and motion —
-              and forwards compact summaries to a lightweight server or local hub.
-            </p>
-          </div>
-          <div class="section-text">
-            <h2>Our Approach</h2>
-            <div class="pill-grid">
-              <div class="pill">
-                <h4>1. Upcycle</h4>
-                <p>Use retired smartphones as sensor nodes instead of buying new hardware.</p>
-              </div>
-              <div class="pill">
-                <h4>2. Harvest</h4>
-                <p>Replace the phone battery with solar / RF / supercapacitor-based power input.</p>
-              </div>
-              <div class="pill">
-                <h4>3. Sense</h4>
-                <p>Run lightweight sensing tasks: basic image capture, motion patterns.</p>
-              </div>
-              <div class="pill">
-                <h4>4. Report</h4>
-                <p>Send aggregated metrics or event alerts to a monitoring dashboard.</p>
-              </div>
+    <section class="system-section" aria-labelledby="system-title">
+      <div class="section-wrap system-inner">
+        <div class="system-heading">
+          <h2 id="system-title">From old phone<br>to sensing node.</h2>
+        </div>
+        <figure class="research-figure research-figure--wide system-diagram">
+          <div class="figure-scroll" tabindex="0" role="group" aria-label="Scrollable PhoneKintsugi architecture diagram">
+            <div class="system-diagram-frame">
+              <img src="assets/research-figures/phonekintsugi-architecture.png" width="2016" height="560" loading="lazy" decoding="async" alt="PhoneKintsugi architecture showing how a coding agent ports a phone to Linux, how a solar-powered node sends photos over Bluetooth and LoRa, and how the base station forwards them to the backend.">
+              <svg class="system-flow" viewBox="0 0 1008 280" aria-hidden="true">
+                <defs>
+                  <path id="system-sun-ray" d="M 0 0 V 12 M -3 8 L 0 12 L 3 8"/>
+                </defs>
+                <g class="system-sunlight">
+                  <use href="#system-sun-ray" x="614" y="46"/>
+                  <use href="#system-sun-ray" x="635" y="46"/>
+                  <use href="#system-sun-ray" x="656" y="46"/>
+                  <use href="#system-sun-ray" x="677" y="46"/>
+                  <use href="#system-sun-ray" x="698" y="46"/>
+                  <use href="#system-sun-ray" x="719" y="46"/>
+                </g>
+                <path opacity="0" d="M -11 -2.5 H 1 V -7 L 11 0 L 1 7 V 2.5 H -11 Z">
+                  <animateMotion begin="1.2s" dur="3s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.57;1"
+                    path="M 836 201 V 76 H 870"/>
+                  <animate attributeName="opacity" begin="1.2s" dur="3s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.11;0.47;0.57;1"/>
+                </path>
+              </svg>
             </div>
           </div>
-        </div>
-        </div>
-    </section>
-
-    <!-- section: Workflow -->
-    <section class="lab-about-section" id="workflow">
-      <div class="lab-about-inner">
-        <div class="section-text">
-          <h2>System Workflow</h2>
-        </div>
-        <p class="section-intro">
-          Below is the high-level pipeline that connects the physical environment to
-          human-readable insights — using only an old phone and minimal external hardware.
-        </p>
-
-        <div class="workflow">
-          <div class="workflow-step">
-            <span class="step-badge">01</span>
-            <h3>Passive Sensing</h3>
-            <p>Phone sensors capture raw data (audio snippets, low-res frames, IMU samples).</p>
+          <figcaption>PhoneKintsugi system architecture. The green arrow follows the HTTP connection from the base station to the ingest API. <a href="assets/research-figures/phonekintsugi-architecture.png">Open full-size diagram</a></figcaption>
+        </figure>
+        <div class="system-details">
+          <div>
+            <h3>AI-Assisted Device Porting</h3>
+            <p>PhoneKintsugi uses AI coding agents to assist with device-specific Linux porting, driver adaptation, and hardware validation. The phonekit toolkit provides a reusable workflow for transforming retired smartphones into sensing platforms while maintaining human oversight for critical hardware operations.</p>
           </div>
-          <div class="workflow-arrow"></div>
-
-          <div class="workflow-step">
-            <span class="step-badge">02</span>
-            <h3>On-Device Processing</h3>
-            <p>Lightweight models or thresholds detect events (e.g., bird calls, noise spikes).</p>
+          <div>
+            <h3>On-Device Sensing</h3>
+            <p>Repurposed smartphones leverage their existing cameras, processors, and wireless interfaces for environmental monitoring. The system explores on-device image processing, energy-efficient operation, and intermittent sensing powered by harvested solar energy.</p>
           </div>
-          <div class="workflow-arrow"></div>
-
-          <div class="workflow-step">
-            <span class="step-badge">03</span>
-            <h3>Data Uplink</h3>
-            <p>Compressed summaries or labels are transmitted when energy is available.</p>
-          </div>
-          <div class="workflow-arrow"></div>
-
-          <div class="workflow-step">
-            <span class="step-badge">04</span>
-            <h3>Dashboard & Research</h3>
-            <p>Researchers visualize time series, event frequency, and environmental trends.</p>
+          <div>
+            <h3>Data Delivery and Integration</h3>
+            <p>Captured images can be transmitted over Wi-Fi or through a BLE-to-LoRa communication link. A backend infrastructure supports image ingestion, storage, visualization, and integration with environmental monitoring platforms such as <a href="https://phenocam.nau.edu/webcam/">PhenoCam</a>.</p>
           </div>
         </div>
       </div>
     </section>
-    <!-- section: Result & Donor -->
-    <section class="lab-about-section" id="results">
-      <div class="lab-about-inner">
-        <div class="section-text">
-          <h2>Early Results</h2>
-          <p>
-            In our initial experiments, a single recycled smartphone mounted outdoors and
-            powered by a small solar panel was able to collect data continuously over
-            multiple weeks, without any manual charging.
-          </p>
-          <p>We validate that even in low-power conditions, the device can:</p>
-          <ul class="bullet-list">
-            <li>Capture acoustic patterns (e.g., traffic noise, bird activity).</li>
-            <li>Detect motion or vibration events via IMU sensors.</li>
-            <li>Upload summarized data whenever sufficient energy is available.</li>
-          </ul>
+
+    <section class="prototypes-section section-wrap" id="prototypes" aria-labelledby="prototypes-title">
+      <div class="prototype-intro">
+        <h2 id="prototypes-title">Hardware Design</h2>
+      </div>
+      <div class="prototype-photo-pair">
+        <figure class="prototype-photo">
+          <img
+            src="assets/optimized/prototype-v2.jpg"
+            width="1600"
+            height="1067"
+            alt="Solar-powered smartphone prototype with an A-shaped panel roof and phone mounted below."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Version 01</figcaption>
+        </figure>
+        <figure class="prototype-photo">
+          <img
+            src="assets/node_tree.jpg"
+            width="1800"
+            height="1753"
+            alt="Version 2 prototype mounted on a tree, with a solar panel above the phone and electronics."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Version 02</figcaption>
+        </figure>
+      </div>
+      <p class="prototype-resource-note">CAD files — Coming soon.</p>
+      <section class="hardware-explorer" aria-labelledby="hardware-explorer-title">
+        <h3 id="hardware-explorer-title">How the system works</h3>
+        <p>Hover, focus, or tap a component to see what it does.</p>
+        <div class="hardware-scroll" tabindex="0" role="group" aria-label="Scrollable hardware architecture">
+          <div class="hardware-map">
+            <svg class="hardware-wires" viewBox="0 0 1000 310" preserveAspectRatio="none" aria-hidden="true">
+              <g class="hardware-power">
+                <path d="M 375 108 V 28 H 875 V 108"/>
+                <path d="M 145 108 V 68 H 369 M 381 68 H 625 V 108"/>
+                <path d="M 205 166 H 295 M 455 166 H 545"/>
+              </g>
+              <path class="hardware-data" d="M 705 166 H 795"/>
+            </svg>
+            <span class="hardware-wire-label hardware-wire-label--radio">Power to radio</span>
+            <span class="hardware-wire-label hardware-wire-label--usb">5 V USB startup</span>
+            <span class="hardware-wire-label hardware-wire-label--input">5 V</span>
+            <span class="hardware-wire-label hardware-wire-label--output">3.8 V</span>
+            <span class="hardware-wire-label hardware-wire-label--ble">BLE</span>
+            <div class="hardware-components">
+              <button class="hardware-component" type="button" aria-pressed="true" data-description="The folding 10 W panel provides 5 V USB output. It feeds the regulator and the Galaxy S5 USB startup input.">
+                <span class="hardware-photo hardware-photo--panel" aria-hidden="true"></span>
+                <strong>Solar panel</strong>
+                <span>10 W · 5 V USB</span>
+              </button>
+              <button class="hardware-component" type="button" aria-pressed="false" data-description="The regulator powers the LoRa module and feeds the phone through the retained battery protection board at its B+ and B− pads. The S5 bench build used an LM2596S set to 3.8 V for the phone.">
+                <span class="hardware-photo hardware-photo--buck" aria-hidden="true"></span>
+                <strong>Regulator</strong>
+                <span>LM2596S · bench build</span>
+              </button>
+              <button class="hardware-component" type="button" aria-pressed="false" data-description="The Galaxy S5 captures photos under Linux. Regulated power enters at the battery pads, 5 V on USB triggers startup, and Bluetooth Low Energy carries photos to the external radio.">
+                <span class="hardware-photo hardware-photo--phone" aria-hidden="true"></span>
+                <strong>Smartphone</strong>
+                <span>Samsung Galaxy S5</span>
+              </button>
+              <button class="hardware-component" type="button" aria-pressed="false" data-description="The LoRa module gets power from the regulator. The XIAO nRF52840 receives photos over Bluetooth Low Energy, and the attached Wio-SX1262 relays them over LoRa to the base station.">
+                <span class="hardware-photo hardware-photo--radio" aria-hidden="true"></span>
+                <strong>LoRa module</strong>
+                <span>nRF52840 + SX1262</span>
+              </button>
+            </div>
+          </div>
         </div>
+        <div class="hardware-legend" aria-label="Connection legend">
+          <span>Wired power</span>
+          <span>Wireless data</span>
+        </div>
+        <p class="hardware-detail" aria-live="polite"><strong>Solar panel.</strong> <span>The folding 10 W panel provides 5 V USB output. It feeds the regulator and the Galaxy S5 USB startup input.</span></p>
+      </section>
+    </section>
+
+    <section class="research-section" id="research" aria-labelledby="research-title">
+      <div class="section-wrap">
+        <div class="results-intro">
+          <h2 id="research-title">Experimental results.</h2>
+        </div>
+        <div class="results-experiments">
+          <figure class="boot-performance">
+            <figcaption class="boot-performance-caption">
+              <strong>Linux vs. Android startup</strong>
+              <p>This chart compares how long four phones take to start and how much energy they use. Both matter when a solar-powered phone needs to wake up and capture a photo on limited energy.</p>
+              <p>The labeled boot times start at kernel launch. Hatched bars show the fixed bootloader time. Boot energy includes Bluetooth startup. Values marked ~ are estimates.</p>
+            </figcaption>
+            <div class="boot-performance-image">
+              <img
+                src="assets/boot-comparison.png?v=high-resolution"
+                width="2400"
+                height="980"
+                alt="Boot time and energy on Galaxy S5, Pixel 5a, Pixel 8, and Moto G Play. Linux uses less startup time and energy on the three phones with both measurements shown. Galaxy S5 Android boot time and both energy values are TBD."
+                decoding="async"
+              >
+            </div>
+          </figure>
+          <section class="results-group" aria-labelledby="segmentation-results-title">
+            <h3 id="segmentation-results-title">On-device ML inference</h3>
+            <div class="results-segmentation">
+              <figure class="results-figure">
+                <img
+                  src="assets/segmentation.png"
+                  width="1410"
+                  height="940"
+                  alt="Outdoor landscape with colored semantic-segmentation regions overlaid."
+                  loading="lazy"
+                  decoding="async"
+                >
+                <figcaption>Model-only warm inference · SegFormer-B0 · Pixel 5a · 320 × 320</figcaption>
+              </figure>
+              <div class="segmentation-result-metrics">
+                <article class="segmentation-result">
+                  <p class="segmentation-result-value">1.55×</p>
+                  <div>
+                    <h4>Faster segmentation</h4>
+                    <p>CPU FP16 0.97 s vs. Vulkan packed FP16 0.63 s; 180 resident forwards per mode. Model setup excluded; Vulkan arithmetic FP32.</p>
+                  </div>
+                </article>
+                <article class="segmentation-result">
+                  <p class="segmentation-result-value">&gt;99.8<span>%</span></p>
+                  <div>
+                    <h4>Agreement with CPU reference</h4>
+                    <p>Two archived outdoor inputs; software agreement, not field accuracy.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+          <section class="results-group" aria-labelledby="transfer-results-title">
+            <h3 id="transfer-results-title">Wireless photo transfer</h3>
+            <div class="transfer-metrics">
+              <article class="transfer-duration">
+                <p class="transfer-duration-value"><mark>16.8 <span>s</span></mark></p>
+                <h4>Byte-exact JPEG transfer</h4>
+                <p>Pixel 5a · one bench transfer; no range claim.</p>
+              </article>
+              <div class="transfer-details">
+                <article>
+                  <p class="transfer-detail-value">820 × 616</p>
+                  <p>Image resolution</p>
+                </article>
+                <article>
+                  <p class="transfer-detail-value">20,758 bytes</p>
+                  <p>Transfer size</p>
+                </article>
+                <p class="transfer-route">BLE to radio, LoRa to gateway.</p>
+              </div>
+            </div>
+            <p class="results-group-note"><strong>Galaxy S5 r13.</strong> Six byte-exact BLE-to-LoRa photos and five successful naps in a short bench test.</p>
+          </section>
+          <section class="results-group" aria-labelledby="solar-results-title">
+            <h3 id="solar-results-title">Solar experiment and boot-time bench results</h3>
+            <div class="transfer-metrics">
+              <article class="transfer-duration">
+                <p class="transfer-duration-value"><mark>~301 <span>s</span></mark></p>
+                <h4>Galaxy S5 wake interval</h4>
+                <p>Galaxy S5 solar experiment; not an unattended-deployment duration.</p>
+              </article>
+              <div class="transfer-details">
+                <article>
+                  <p class="transfer-detail-value">4.9 J</p>
+                  <p>Estimated median energy above idle per wake</p>
+                </article>
+                <article>
+                  <p class="transfer-detail-value">5.8 s</p>
+                  <p>Pixel 8 Linux boot (5.8 s) vs. Android (13.0 s) in a separate bench timing comparison</p>
+                </article>
+                <p class="transfer-route">Solar wake interval and energy estimate are experiment-specific; boot times are a separate bench comparison. These do not establish reliable unattended operation or M9 completion.</p>
+              </div>
+            </div>
+            <figure class="research-figure">
+              <div class="boot-performance-image">
+                <img src="assets/research-figures/galaxy-s5-solar.png" width="1195" height="700" loading="lazy" decoding="async" alt="Three plots show solar-panel voltage, power above idle, and energy per wake during a six-hour Galaxy S5 experiment. Photo wakes recur every 301 seconds, with a median of 4.9 joules above idle per wake.">
+              </div>
+              <figcaption>Six-hour Galaxy S5 solar run. The shaded interval marks startup. Each recurring power spike marks a wake to take a photo. <a href="assets/research-figures/galaxy-s5-solar.png">Open full-size chart</a></figcaption>
+            </figure>
+          </section>
+        </div>
+        <section class="paper-placeholder" aria-labelledby="paper-placeholder-title">
+          <div>
+            <h3 id="paper-placeholder-title">Read our paper</h3>
+            <p id="paper-placeholder-note">Paper link coming soon.</p>
+          </div>
+          <button class="paper-placeholder-link" type="button" disabled aria-describedby="paper-placeholder-note">
+            Read paper <span aria-hidden="true">↗</span>
+          </button>
+        </section>
+        <section class="citation-card" id="cite" aria-labelledby="citation-title">
+          <h3 id="citation-title">Cite the paper</h3>
+          <div class="citation-preview">
+            <pre id="citation-status"><code>% BibTeX coming soon
+% The citation will be available once the preprint is posted on arXiv.</code></pre>
+            <button type="button" disabled aria-describedby="citation-status">Copy BibTeX</button>
+          </div>
+        </section>
       </div>
     </section>
-    <section class="lab-about-section" id="donor-sponsor">
-      <div class="lab-about-inner">
-        <div class="section-text"></div>
-          <h2>Sponsor</h2>
-          <p class="section-intro">
-          We thank <strong>the National Science Foundation (NSF)</strong> for their generous support, which makes our research possible.
-          </p>
-          <img src="assets/nsf.jpg">
-          <h2 class="section-title">Our Donors</h2>
-          <p class="section-intro">
-          Special thanks to our donor: <strong>Mrs. Linda Bowman</strong>.
-          </p>
-        </div>
+
+    <section class="media-section" id="media" aria-labelledby="media-title">
+      <div class="section-wrap">
+        <h2 id="media-title">Media Coverage</h2>
+        <ul class="coverage-list">
+          <li><a href="https://www.asme.org/topics-resources/content/using-old-smartphones-to-monitor-nature" target="_blank" rel="noopener noreferrer">Using Old Smartphones to Monitor Nature <span>ASME ↗</span></a></li>
+          <li><a href="https://www.umass.edu/news/article/turning-old-smartphones-battery-free-biodegradable-ecosystem-monitors" target="_blank" rel="noopener noreferrer">Turning Old Smartphones into Battery-free, Biodegradable Ecosystem Monitors <span>UMass Amherst ↗</span></a></li>
+          <li><a href="https://www.cics.umass.edu/news/turning-smartphones-ecosystem-monitors" target="_blank" rel="noopener noreferrer">Turning Smartphones into Ecosystem Monitors <span>Manning CICS ↗</span></a></li>
+        </ul>
       </div>
     </section>
-    <!-- section: Team -->
-    <section class="lab-about-section" id="team">
+
+    <section class="lab-about-section" id="team" aria-labelledby="team-title">
+      <h2 class="section-wrap" id="team-title">Meet our team</h2>
       <div class="container center">
         <div class="lab-about-inner">
-          <h2>Research Team</h2>
-          <p class="section-intro">This project is part of an ongoing effort to reduce e-waste and build sustainable sensing systems.</p>
           <div class="team-grid">
             <div class="team-card">
               <div class="avatar">P</div>
               <div class="photo"><img src="assets/vpnguyen.jpeg" alt="VPNguyen" loading="lazy"></div>
               <h3>VP Nguyen</h3>
               <p>Assistant Professor</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
               <!-- <div class="linkedin" id="linkedin-phoebe"><img src="assets/linkedin.png" alt="linkedin-logo" loading="lazy"></div> -->
-          </div>
-          <div class="team-card">
+            </div>
+            <div class="team-card">
               <div class="avatar">P</div>
               <div class="photo"><img src="assets/ganesan.jpg" alt="Ganesan" loading="lazy"></div>
               <h3>Deepak Ganesan</h3>
               <p>Professor</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
               <!-- <div class="linkedin" id="linkedin-phoebe"><img src="assets/linkedin.png" alt="linkedin-logo" loading="lazy"></div> -->
-          </div>
-          <div class="team-card">
+            </div>
+            <div class="team-card">
               <div class="avatar">P</div>
               <div class="photo"><img src="assets/HuiGuan.jpg" alt="HuiGuan" loading="lazy"></div>
               <h3>Hui Guan</h3>
               <p>Assistant Professor</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
               <!-- <div class="linkedin" id="linkedin-phoebe"><img src="assets/linkedin.png" alt="linkedin-logo" loading="lazy"></div> -->
-          </div>
-          <div class="team-card">
+            </div>
+            <div class="team-card">
               <div class="avatar">L</div>
               <div class="photo"><img src="assets/RickHarper.jpg" alt="Rick Harper" loading="lazy"></div>
               <h3>Richard W. Harper</h3>
-              <p>
-                  Extension Professor of Urban & Community Forestry
-              </p>
-              <p><a href="https://www.umass.edu/natural-sciences/" target="_blank" rel="noopener noreferrer">College of Natural Science</a></p>
-          </div>
-          <div class="team-card">
-                  <div class="avatar">L</div>
-                  <div class="photo"><img src="assets/GilmoreTroy.jpg" alt="Troy Gilmore" loading="lazy"></div>
-                  <h3>Gilmore Troy</h3>
-                  <p>
-                    Associate Professor
-                  </p>
-                  <p><a href="https://bse.unl.edu/person/troy-gilmore/" target="_blank" rel="noopener noreferrer">University of Nebraska–Lincoln</a></p>
+              <p>Extension Professor of Urban &amp; Community Forestry</p>
+              <p><a href="https://www.umass.edu/natural-sciences/" target="_blank" rel="noopener noreferrer">College of Natural Sciences</a></p>
             </div>
             <div class="team-card">
-                  <div class="avatar">L</div>
-                  <div class="photo"><img src="assets/AndrewRichardson.png" alt="Andrew Richardson" loading="lazy"></div>
-                  <h3>Andrew Richardson</h3>
-                  <p>
-                    Regents' Professor, ECOSS/SICCS
-                  </p>
-                  <p><a href="https://ecoss-nau.org/team/andrew-richardson/" target="_blank" rel="noopener noreferrer">Northen Arizona University</a></p>
+              <div class="avatar">L</div>
+              <div class="photo"><img src="assets/GilmoreTroy.jpg" alt="Troy Gilmore" loading="lazy"></div>
+              <h3>Troy Gilmore</h3>
+              <p>Associate Professor</p>
+              <p><a href="https://bse.unl.edu/person/troy-gilmore/" target="_blank" rel="noopener noreferrer">University of Nebraska–Lincoln</a></p>
             </div>
             <div class="team-card">
-              <div class="avatar">G</div>
-              <div class="photo"><img src="assets/gary.png" alt="Gary" loading="lazy"></div>
-              <h3>Gary Zhen</h3>
-              <p>Undergraduate student</p>
-              <p><a href="https://www.umass.edu/engineering/electrical-and-computer-engineering" target="_blank" rel="noopener noreferrer">Riccio College of Engineering</a></p>
-            </div>
-
-            <div class="team-card">
-              <div class="avatar">P</div>
-              <div class="photo"><img src="assets/phoebe.png" alt="Phoebe" loading="lazy"></div>
-              <h3>Phoebe Lo</h3>
-              <p>Undergraduate student</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
-              <!-- <div class="linkedin" id="linkedin-phoebe"><img src="assets/linkedin.png" alt="linkedin-logo" loading="lazy"></div> -->
+              <div class="avatar">L</div>
+              <div class="photo"><img src="assets/AndrewRichardson.png" alt="Andrew Richardson" loading="lazy"></div>
+              <h3>Andrew Richardson</h3>
+              <p>Regents' Professor, ECOSS/SICCS</p>
+              <p><a href="https://experts.nau.edu/en/persons/andrew-richardson/" target="_blank" rel="noopener noreferrer">Northern Arizona University</a></p>
             </div>
             <div class="team-card">
               <div class="avatar">P</div>
-              <div class="photo"><img src="assets/AmirRadmehr.jpeg" alt="AmirRadmehr" loading="lazy"></div>
-              <h3>Amir Radmeher</h3>
+              <div class="photo"><img src="assets/AmirRadmehr.jpeg" alt="Amir Radmehr" loading="lazy"></div>
+              <h3>Amir Radmehr</h3>
               <p>PhD Student</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
               <!-- <div class="linkedin" id="linkedin-phoebe"><img src="assets/linkedin.png" alt="linkedin-logo" loading="lazy"></div> -->
+            </div>
+            <div class="team-card">
+              <div class="photo"><img src="assets/VuLe.png" alt="Vu Le" loading="lazy"></div>
+              <h3>Vu Le</h3>
+              <p>PhD Student</p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
+            </div>
+            <div class="team-card">
+              <div class="avatar">L</div>
+              <div class="photo"><img src="assets/linh.png" alt="Linh Dang" loading="lazy"></div>
+              <h3>Linh Dang</h3>
+              <p>Undergraduate Student</p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
+            </div>
+            <div class="team-card">
+              <div class="photo"><img src="assets/AbdulAziz.jpeg" alt="Abdul Aziz" loading="lazy"></div>
+              <h3>Abdul Aziz</h3>
+              <p>PhD Student</p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
             </div>
             <div class="team-card">
               <div class="avatar">D</div>
               <div class="photo"><img src="assets/duc.png" alt="Duc Nghiem" loading="lazy"></div>
               <h3>Duc Nghiem</h3>
-              <p>Undergraduate student</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <p>Undergraduate Student</p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
             </div>
-
             <div class="team-card">
-              <div class="avatar">L</div>
-              <div class="photo"><img src="assets/linh.png" alt="Linh Dang" loading="lazy"></div>
-              <h3>Linh Dang</h3>
-              <p>Undergraduate student</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
-            </div>
-
-            <div class="team-card">
-              <div class="avatar">L</div>
-              <div class="photo"><img src="assets/lucas.png" alt="Lucas" loading="lazy"></div>
-              <h3>Lucas Nguyen</h3>
-              <p>Undergraduate student</p>
-              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information & Computer Sciences</a></p>
+              <div class="photo"><img src="assets/Itir.jpg" alt="Itir Sayar" loading="lazy"></div>
+              <h3>Itir Sayar</h3>
+              <p>PhD Student</p>
+              <p><a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Manning College of Information &amp; Computer Sciences</a></p>
             </div>
           </div>
-          </div>
         </div>
-        </div>
-    </section>
-    <!-- section: About lab -->
-    <section id="about-lab" class="lab-about-section">
-      <div class="lab-about-inner">
-        <h2>About Wireless and Sensor Systems Lab</h2>
-
-        <p>
-          WSSL's broad research interests are in the areas of
-          <b>AI-powered mobile/wearable computing</b> and sustainable computing.
-          Our research agenda focuses on <b>Sustainable Autonomous Things (SATs)</b>
-          for realizing the vision of:
-        </p>
-
-        <ul>
-          <li>the Internet of Sustainable Medical Things</li>
-          <li>the Internet of Sustainable Living Things</li>
-          <li>and the Internet of Sustainable Flying Things</li>
-        </ul>
-
-        <p>
-          Our work is interdisciplinary in nature, combining innovations in sensor
-          and sensing system development, algorithms, data analytics, signal processing,
-          hardware, and firmware optimization to invent:
-        </p>
-
-        <ol>
-          <li>A new class of medical devices that can continuously and unobtrusively collect novel and important health data in non-clinical settings.</li>
-          <li>A new class of living sensors that can live with plants and animals.</li>
-          <li>A new class of unmanned aerial vehicles requiring extremely low maintenance.</li>
-          <li>We are also interested in sustainable quantum computing. Together with Berkeley Lab, we have made exciting progress.</li>
-        </ol>
       </div>
+    </section>
 
+    <section class="support-section" aria-labelledby="support-title">
+      <div class="section-wrap support-grid">
+        <div>
+          <div class="section-kicker">With gratitude</div>
+          <h2 id="support-title">Made possible<br>by our supporters.</h2>
+          <p>We thank the National Science Foundation (NSF) for its generous support, which makes this research possible.</p>
+          <p>Special thanks to our donor, Mrs. Linda Bowman.</p>
+        </div>
+        <figure class="nsf-mark">
+          <img src="assets/optimized/nsf-transparent.png" width="900" height="403" alt="U.S. National Science Foundation logo" loading="lazy">
+          <figcaption>National Science Foundation</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lab-section section-wrap" aria-labelledby="lab-title">
+      <div class="section-kicker">About WSSL</div>
+      <div class="lab-grid">
+        <h2 id="lab-title">Wireless and Sensor Systems Lab</h2>
+        <div>
+          <p>WSSL's broad research interests are in AI-powered mobile and wearable computing and sustainable computing. Its research agenda focuses on <strong>Sustainable Autonomous Things (SATs)</strong> and the vision of:</p>
+          <ul>
+            <li>the Internet of Sustainable Medical Things</li>
+            <li>the Internet of Sustainable Living Things</li>
+            <li>the Internet of Sustainable Flying Things</li>
+          </ul>
+          <p>The lab's interdisciplinary work combines sensor and sensing system development, algorithms, data analytics, signal processing, hardware, and firmware optimization to explore:</p>
+          <ul>
+            <li>Medical devices that continuously and unobtrusively collect health data in non-clinical settings.</li>
+            <li>Living sensors that can live with plants and animals.</li>
+            <li>Unmanned aerial vehicles requiring extremely low maintenance.</li>
+            <li>Sustainable quantum computing; the lab notes progress with Berkeley Lab.</li>
+          </ul>
+          <a class="text-link" href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">Visit Manning College of Information &amp; Computer Sciences <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer" role="contentinfo">
-    <div class="container footer-inner">
-      <p>© 2025 UMass Amherst - Wireless and Sensor Systems Laboratory · Built to share our research with the world.</p>
-      <p class="footer-small">This is a research demo page and not a commercial product.</p>
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand brand-footer" href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer" aria-label="Wireless and Sensor Systems Lab website">
+        <img src="assets/logo-wssl.png" width="44" height="38" alt="">
+        <span>Wireless &amp; Sensor<br>Systems Lab</span>
+      </a>
+      <p class="footer-attribution">A research project by the Wireless and Sensor Systems Lab (WSSL) at the University of Massachusetts Amherst.</p>
+      <nav class="footer-links" aria-label="Organization links">
+        <a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">WSSL</a>
+        <a href="https://www.umass.edu/" target="_blank" rel="noopener noreferrer">UMass Amherst</a>
+        <a href="https://github.com/vpnguyencs/battery-free-old-smartphone" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
   </footer>
 
   <script>
-  function scrollToAbout() {
-    const el = document.querySelector("#about-lab");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  }
+    (() => {
+      if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+        const previousScrollRestoration = history.scrollRestoration;
+        history.scrollRestoration = "manual";
+        window.addEventListener("pageshow", () => {
+          window.requestAnimationFrame(() => {
+            window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+            history.scrollRestoration = previousScrollRestoration;
+          });
+        }, { once: true });
+      }
 
-  document.addEventListener('DOMContentLoaded', () => {
-    const track = document.querySelector('.prototype-track');
-    const dots = Array.from(document.querySelectorAll('.p-dot'));
-    if (!track || dots.length === 0) return;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const hero = document.querySelector(".hero");
+      const conceptFigure = document.querySelector(".research-figure--concept");
+      const ideaTitle = document.querySelector("#idea-title");
+      const menuButton = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector("#primary-navigation");
 
-    // Respect reduced motion preference
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let index = 0;
-    function showSlide(i) {
-      index = ((i % dots.length) + dots.length) % dots.length;
-      track.style.transform = `translateX(-${index * 100}%)`;
-      dots.forEach((d, idx) => {
-        const active = idx === index;
-        d.classList.toggle('active', active);
-        d.setAttribute('aria-selected', active ? 'true' : 'false');
-        d.setAttribute('tabindex', '0');
-      });
-    }
+      document.documentElement.classList.add("js");
 
-    // Add keyboard/click handlers to dots
-    dots.forEach((dot, i) => {
-      dot.addEventListener('click', () => showSlide(i));
-      dot.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          showSlide(i);
-        }
-        if (e.key === 'ArrowRight') showSlide(i + 1);
-        if (e.key === 'ArrowLeft') showSlide(i - 1);
-      });
-    });
+      if (hero && !reduceMotion.matches) {
+        hero.classList.add("is-opening");
+        let leftTop = false;
+        let scheduled = false;
+        window.addEventListener("scroll", () => {
+          if (window.scrollY > 24) leftTop = true;
+          if (!leftTop || window.scrollY > 24 || scheduled) return;
+          scheduled = true;
+          window.requestAnimationFrame(() => {
+            hero.classList.remove("is-opening");
+            void hero.offsetWidth;
+            hero.classList.add("is-opening");
+            scheduled = false;
+            leftTop = false;
+          });
+        }, { passive: true });
+        reduceMotion.addEventListener?.("change", (event) => {
+          if (event.matches) hero.classList.remove("is-opening");
+        });
+      }
 
-    // Auto-slide unless reduced motion
-    let autoTimer = null;
-    function startAuto() {
-      if (reduceMotion) return;
-      stopAuto();
-      autoTimer = setInterval(() => showSlide(index + 1), 3000);
-    }
-    function stopAuto() {
-      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
-    }
+      if (!reduceMotion.matches && "IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            if (!reduceMotion.matches) {
+              if (entry.target === ideaTitle) {
+                ideaTitle.classList.add("is-revealing");
+              } else {
+                entry.target.closest(".story-section").classList.add("is-revealing-concept");
+              }
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+        if (ideaTitle) observer.observe(ideaTitle);
+        if (conceptFigure) observer.observe(conceptFigure);
+      }
 
-    // Pause auto on focus/hover for better UX
-    const slider = document.querySelector('.prototype-slider');
-    slider.addEventListener('mouseenter', stopAuto);
-    slider.addEventListener('mouseleave', startAuto);
-    slider.addEventListener('focusin', stopAuto);
-    slider.addEventListener('focusout', startAuto);
+      const hardware = document.querySelector(".hardware-explorer");
+      if (hardware) {
+        const components = hardware.querySelectorAll(".hardware-component");
+        const detailTitle = hardware.querySelector(".hardware-detail strong");
+        const detailText = hardware.querySelector(".hardware-detail span");
 
-    // initialize
-    showSlide(0);
-    startAuto();
-  });
+        const showComponent = (component) => {
+          if (component.getAttribute("aria-pressed") === "true") return;
+          components.forEach((item) => item.setAttribute("aria-pressed", String(item === component)));
+          detailTitle.textContent = component.querySelector("strong").textContent + ".";
+          detailText.textContent = component.dataset.description;
+        };
+
+        components.forEach((component) => {
+          component.addEventListener("pointerenter", (event) => {
+            if (event.pointerType === "mouse") showComponent(component);
+          });
+          component.addEventListener("focus", () => showComponent(component));
+          component.addEventListener("click", () => showComponent(component));
+        });
+      }
+
+      if (menuButton && navigation) {
+        const closeMenu = () => {
+          menuButton.setAttribute("aria-expanded", "false");
+          navigation.classList.remove("is-open");
+        };
+        menuButton.addEventListener("click", () => {
+          const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+          menuButton.setAttribute("aria-expanded", String(!isOpen));
+          navigation.classList.toggle("is-open", !isOpen);
+        });
+        navigation.addEventListener("click", (event) => {
+          if (event.target.closest("a")) closeMenu();
+        });
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") {
+            closeMenu();
+            menuButton.focus();
+          }
+        });
+        window.matchMedia("(min-width: 801px)").addEventListener?.("change", closeMenu);
+      }
+
+    })();
   </script>
 </body>
 </html>
