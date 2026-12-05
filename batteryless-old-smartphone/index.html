@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#F4F6F3">
   <title>PhoneKintsugi | WSSL</title>
   <link rel="icon" href="assets/logo-wssl.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=citation-card">
+  <link rel="stylesheet" href="style.css?v=slower-phone-drop">
   <link rel="preload" as="image" href="assets/tree-node-3.png" fetchpriority="high" media="(min-width: 1001px)">
   <link rel="preload" as="image" href="assets/node-tree-new.png" fetchpriority="high" media="(max-width: 1000px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,10 +70,54 @@
 
     <section class="story-section section-wrap" id="idea" aria-labelledby="idea-title">
       <div class="story-grid">
-        <h2 id="idea-title">A <mark>useful sensor</mark><br>may already <span>be in<br>your pocket.</span></h2>
+        <div>
+          <p class="section-kicker story-eyebrow">WHY REUSE SMARTPHONES?</p>
+          <h2 id="idea-title">A <mark>useful sensor</mark><br>may already <span>be in<br>your cabinet.</span></h2>
+          <p class="story-stat">
+            <strong>2–3 years</strong>
+            The replacement cycle for most smartphones.
+          </p>
+          <figure class="phone-disposal">
+            <p class="story-stat">
+              <strong>5.3 billion</strong>
+              Mobile phones expected to fall out of use in 2022.
+            </p>
+            <div class="phone-disposal-scene" aria-hidden="true">
+              <div class="wastebasket-crop">
+                <img src="assets/optimized/black-wastebasket.jpg" width="720" height="720" alt="" decoding="async">
+              </div>
+              <div class="falling-phones">
+                <span style="--delay: 0s; --start: 18%; --end: 45%; --tilt: -48deg"></span>
+                <span style="--delay: .6s; --start: 80%; --end: 57%; --tilt: 46deg"></span>
+                <span style="--delay: 1.2s; --start: 34%; --end: 50%; --tilt: -25deg"></span>
+                <span style="--delay: 1.8s; --start: 65%; --end: 47%; --tilt: 33deg"></span>
+                <span style="--delay: 2.4s; --start: 13%; --end: 42%; --tilt: -58deg"></span>
+                <span style="--delay: 3s; --start: 87%; --end: 54%; --tilt: 62deg"></span>
+                <span style="--delay: 3.6s; --start: 47%; --end: 51%; --tilt: -12deg"></span>
+                <span style="--delay: 4.2s; --start: 73%; --end: 60%; --tilt: 40deg"></span>
+                <span style="--delay: 4.8s; --start: 25%; --end: 46%; --tilt: -39deg"></span>
+              </div>
+            </div>
+            <figcaption>
+              Out of roughly 16 billion mobile phones worldwide in 2022.
+              <a href="https://unitar.org/about/news-stories/news/16-billion-mobile-phones-possessed-worldwide-53-billion-will-become-waste-2022">UNITAR &amp; WEEE Forum (2022)</a>
+            </figcaption>
+          </figure>
+          <p class="story-question">What if we gave these devices a second life?</p>
+        </div>
         <div class="story-copy">
-          <p>Traditional environmental sensing systems often require dedicated hardware and regular maintenance, making large-scale deployments costly. Retired smartphones offer a promising alternative, combining high-resolution cameras, computing capabilities, and wireless connectivity in a single, readily available device.</p>
-          <p>Our research explores how these devices can be repurposed into energy-efficient sensing nodes. Initial experiments with a Galaxy S5 demonstrate the feasibility of intermittent solar-powered operation without relying on the phone’s original battery.</p>
+          <h3>The Opportunity</h3>
+          <p>With most smartphones replaced every 2–3 years and billions of IoT devices in use globally, the environmental and economic costs of short device lifespans are substantial.</p>
+          <figure class="story-photo">
+            <img src="assets/optimized/retired-smartphones.jpg" width="1200" height="783" loading="lazy" decoding="async" alt="A pile of retired smartphones with worn screens and colorful cases on a wooden table.">
+            <figcaption>Retired smartphones. <a href="https://www.umass.edu/news/article/turning-old-smartphones-battery-free-biodegradable-ecosystem-monitors">Photo source: UMass Amherst</a></figcaption>
+          </figure>
+          <p>This project addresses these concerns by integrating repurposed smartphones into real-world monitoring networks for tree phenotyping and river dynamics. Equipped with biocompatible, energy-harvesting phone cases, these smartphones operate without batteries or manual maintenance.</p>
+          <p>This work promotes the progress of science by extending the utility of existing devices, reducing infrastructure costs, and supporting environmental science through scalable, real-time data collection. The project also supports graduate and undergraduate research and encourages the reuse of computing resources in sustainable applications.</p>
+          <h3>Our Approach</h3>
+          <p>The project develops models, algorithms, hardware platforms, and foundational methods for creating an ultra-long-lived, maintenance-free remote sensing platform for environmental applications. It focuses on transforming discarded smartphones into reusable, battery-free sensors equipped with custom-designed, energy-harvesting phone cases.</p>
+          <p>These systems use capacitor-based energy storage to operate under intermittent power. The research includes the development of battery-free computing techniques, energy-aware scheduling strategies, and domain adaptation algorithms to support a wide range of smartphone models and environmental conditions.</p>
+          <p>The system monitors tree canopies through image capture and data logging. Evaluation includes iterative hardware-software co-design and field testing in diverse geographic regions. The resulting platform contributes to ecological monitoring, embedded computing, and the broader understanding of sustainable sensing in resource-constrained environments.</p>
           <a class="text-link" href="#prototypes">Meet the prototypes <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -84,23 +128,17 @@
       </div>
       <figure class="research-figure research-figure--concept">
         <div class="concept-effects" aria-hidden="true">
-          <svg class="concept-lora" viewBox="0 0 1180 590">
+          <svg class="concept-lora" viewBox="0 0 1779 884">
             <path d="M -14 -3 H 1 V -9 L 14 0 L 1 9 V 3 H -14 Z">
               <animateMotion dur="3.5s" repeatCount="indefinite" rotate="auto"
-                path="M 517 359 C 606 251, 696 199, 795 200 C 895 199, 984 237, 1080 310"/>
+                path="M 768 525 C 893 370, 1037 295, 1178 296 C 1335 294, 1468 358, 1600 449"/>
               <animate attributeName="opacity" dur="3.5s" repeatCount="indefinite"
-                values="0;1;1;0" keyTimes="0;0.12;0.85;1"/>
-            </path>
-            <path opacity="0" d="M -14 -3 H 1 V -9 L 14 0 L 1 9 V 3 H -14 Z">
-              <animateMotion begin="1.2s" dur="3.5s" repeatCount="indefinite" rotate="auto"
-                path="M 876 262 C 918 244, 961 242, 995 256 C 1026 270, 1055 293, 1080 310"/>
-              <animate attributeName="opacity" begin="1.2s" dur="3.5s" repeatCount="indefinite"
                 values="0;1;1;0" keyTimes="0;0.12;0.85;1"/>
             </path>
           </svg>
         </div>
         <figcaption>
-          <a href="assets/research-figures/concept.png"><span class="sr-only">Concept diagram showing discarded phones, agent-built Linux, a solar-powered sensing node, LoRa communication, and environmental observations. </span>Open full-size figure</a>
+          <a href="assets/research-figures/phonekintsugi-concept.webp"><span class="sr-only">Concept diagram showing discarded phones, agent-built Linux, a solar-powered sensing node, LoRa communication, and environmental observations. </span>Open full-size figure</a>
         </figcaption>
       </figure>
     </section>
@@ -113,28 +151,28 @@
         <figure class="research-figure research-figure--wide system-diagram">
           <div class="figure-scroll" tabindex="0" role="group" aria-label="Scrollable PhoneKintsugi architecture diagram">
             <div class="system-diagram-frame">
-              <img src="assets/research-figures/phonekintsugi-architecture.png" width="2016" height="560" loading="lazy" decoding="async" alt="PhoneKintsugi architecture showing how a coding agent ports a phone to Linux, how a solar-powered node sends photos over Bluetooth and LoRa, and how the base station forwards them to the backend.">
-              <svg class="system-flow" viewBox="0 0 1008 280" aria-hidden="true">
+              <img src="assets/research-figures/phonekintsugi-architecture-v2.png" width="1824" height="502" loading="lazy" decoding="async" alt="PhoneKintsugi architecture showing how a coding agent ports a phone to Linux, how a solar-powered node sends photos over Bluetooth and LoRa, and how the base station forwards them to the backend.">
+              <svg class="system-flow" viewBox="0 0 912 251" aria-hidden="true">
                 <defs>
                   <path id="system-sun-ray" d="M 0 0 V 12 M -3 8 L 0 12 L 3 8"/>
                 </defs>
                 <g class="system-sunlight">
-                  <use href="#system-sun-ray" x="614" y="46"/>
-                  <use href="#system-sun-ray" x="635" y="46"/>
-                  <use href="#system-sun-ray" x="656" y="46"/>
-                  <use href="#system-sun-ray" x="677" y="46"/>
-                  <use href="#system-sun-ray" x="698" y="46"/>
-                  <use href="#system-sun-ray" x="719" y="46"/>
+                  <use href="#system-sun-ray" x="553" y="39"/>
+                  <use href="#system-sun-ray" x="571" y="39"/>
+                  <use href="#system-sun-ray" x="590" y="39"/>
+                  <use href="#system-sun-ray" x="608" y="39"/>
+                  <use href="#system-sun-ray" x="626" y="39"/>
+                  <use href="#system-sun-ray" x="645" y="39"/>
                 </g>
                 <path opacity="0" d="M -11 -2.5 H 1 V -7 L 11 0 L 1 7 V 2.5 H -11 Z">
                   <animateMotion begin="1.2s" dur="3s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.57;1"
-                    path="M 836 201 V 76 H 870"/>
+                    path="M 747 176 V 65 H 776"/>
                   <animate attributeName="opacity" begin="1.2s" dur="3s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.11;0.47;0.57;1"/>
                 </path>
               </svg>
             </div>
           </div>
-          <figcaption>PhoneKintsugi system architecture. The green arrow follows the HTTP connection from the base station to the ingest API. <a href="assets/research-figures/phonekintsugi-architecture.png">Open full-size diagram</a></figcaption>
+          <figcaption>PhoneKintsugi system architecture. The green arrow follows the HTTP connection from the base station to the ingest API. <a href="assets/research-figures/phonekintsugi-architecture-v2.png">Open full-size diagram</a></figcaption>
         </figure>
         <div class="system-details">
           <div>
@@ -533,6 +571,7 @@
       const hero = document.querySelector(".hero");
       const conceptFigure = document.querySelector(".research-figure--concept");
       const ideaTitle = document.querySelector("#idea-title");
+      const phoneDisposal = document.querySelector(".phone-disposal-scene");
       const menuButton = document.querySelector(".menu-toggle");
       const navigation = document.querySelector("#primary-navigation");
 
@@ -563,17 +602,19 @@
         const observer = new IntersectionObserver((entries) => {
           for (const entry of entries) {
             if (!entry.isIntersecting) continue;
+            if (entry.target === phoneDisposal && entry.intersectionRatio < 0.35) continue;
             if (!reduceMotion.matches) {
-              if (entry.target === ideaTitle) {
-                ideaTitle.classList.add("is-revealing");
-              } else {
+              if (entry.target === conceptFigure) {
                 entry.target.closest(".story-section").classList.add("is-revealing-concept");
+              } else {
+                entry.target.classList.add("is-revealing");
               }
             }
             observer.unobserve(entry.target);
           }
-        });
+        }, { threshold: [0, 0.35] });
         if (ideaTitle) observer.observe(ideaTitle);
+        if (phoneDisposal) observer.observe(phoneDisposal);
         if (conceptFigure) observer.observe(conceptFigure);
       }
 

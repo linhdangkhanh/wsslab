@@ -380,7 +380,7 @@ h3 {
   width: 100vw;
   height: min(50vw, 590px);
   transform: translateX(-50%);
-  background: url("assets/research-figures/concept.png") center bottom / min(100vw, 1180px) auto no-repeat;
+  background: url("assets/research-figures/phonekintsugi-concept.webp") center bottom / min(100vw, 1180px) auto no-repeat;
   content: "";
 }
 
@@ -389,15 +389,15 @@ h3 {
   bottom: 0;
   left: 50%;
   width: min(100vw, 1180px);
-  aspect-ratio: 2;
+  aspect-ratio: 1779 / 884;
   transform: translateX(-50%);
   pointer-events: none;
 }
 
 .concept-effects::before {
   position: absolute;
-  top: 15%;
-  left: 90.8%;
+  top: 13.6%;
+  left: 90.2%;
   width: 10%;
   aspect-ratio: 1;
   border: 2px solid #FFAE19;
@@ -454,6 +454,124 @@ h3 {
   margin-top: 34px;
 }
 
+.story-eyebrow {
+  margin-bottom: 16px;
+}
+
+.story-stat {
+  margin: clamp(26px, 5vw, 64px) 0 0;
+  font-size: 16px;
+}
+
+.story-stat strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: clamp(44px, 6vw, 82px);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+.phone-disposal {
+  margin: clamp(36px, 5vw, 68px) 0 0;
+}
+
+.phone-disposal .story-stat {
+  margin: 0 0 16px;
+  font-size: clamp(17px, 1.45vw, 21px);
+}
+
+.phone-disposal-scene {
+  position: relative;
+  width: min(100%, 470px);
+  aspect-ratio: 2;
+  margin: 0 auto 12px;
+}
+
+.wastebasket-crop {
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  width: 60%;
+  aspect-ratio: 2;
+  overflow: hidden;
+}
+
+.wastebasket-crop img {
+  width: 100%;
+  height: auto;
+}
+
+.falling-phones {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* The lower edge follows the front rim of the bin photo. */
+  clip-path: polygon(0 0, 100% 0, 100% 59%, 64% 59%, 50% 62%, 37% 63%, 0 63%);
+}
+
+.falling-phones span {
+  position: absolute;
+  width: 9.5%;
+  aspect-ratio: 1 / 1.9;
+  border-radius: 15% / 8%;
+  background: url("assets/optimized/galaxy-s5-gold.jpg") center / 200% 100% no-repeat;
+  opacity: 0;
+}
+
+.falling-phones span:nth-child(even) {
+  background-image: url("assets/optimized/galaxy-duos-white.jpg");
+  background-size: 205% 150%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phone-disposal-scene.is-revealing .falling-phones span {
+    animation: drop-phone 5.4s linear var(--delay) infinite;
+  }
+}
+
+@keyframes drop-phone {
+  0% {
+    top: -12%;
+    left: var(--start);
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(var(--tilt));
+    animation-timing-function: ease-out;
+  }
+  5%, 29% { opacity: 1; }
+  16% {
+    top: 23%;
+    left: var(--end);
+    transform: translate(-50%, -50%) rotate(8deg);
+    animation-timing-function: ease-in;
+  }
+  29%, 100% {
+    top: 86%;
+    left: var(--end);
+    transform: translate(-50%, -50%) rotate(8deg);
+  }
+  30%, 100% { opacity: 0; }
+}
+
+.phone-disposal figcaption {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.phone-disposal figcaption a {
+  display: block;
+  width: fit-content;
+  margin-top: 6px;
+  text-underline-offset: 3px;
+}
+
+.story-question {
+  margin: 24px 0 0;
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 680;
+  line-height: 1.25;
+}
+
 #idea-title span {
   text-decoration: underline;
   text-decoration-color: var(--blue);
@@ -495,6 +613,31 @@ h3 {
 
 .story-copy {
   max-width: 530px;
+}
+
+.story-photo {
+  margin: 20px 0;
+}
+
+.story-photo img {
+  width: 100%;
+  height: auto;
+}
+
+.story-photo figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.story-copy h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.story-copy p + h3 {
+  margin-top: 28px;
 }
 
 .story-copy p,
