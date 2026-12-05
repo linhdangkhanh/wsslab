@@ -927,6 +927,7 @@ h3 {
 
 .results-experiments {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 38px;
   margin-top: 42px;
 }
@@ -944,6 +945,24 @@ h3 {
   border: 2px solid #B8DBEE;
   background: var(--paper);
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.boot-performance-image:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.chart-scroll-hint {
+  display: none;
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+@media (max-width: 960px) {
+  .chart-scroll-hint {
+    display: block;
+  }
 }
 
 .boot-performance-image img {
