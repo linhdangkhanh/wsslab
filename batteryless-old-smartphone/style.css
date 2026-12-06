@@ -141,8 +141,7 @@ button:focus-visible {
   gap: clamp(18px, 2.4vw, 36px);
 }
 
-.site-nav a,
-.site-nav .paper-placeholder-link {
+.site-nav a {
   font-size: 20px;
 }
 
@@ -315,12 +314,6 @@ h3 {
   border-color: var(--ink);
   background: var(--ink);
   color: var(--white);
-}
-
-.hero-button-secondary:disabled {
-  font-family: inherit;
-  opacity: 1;
-  cursor: not-allowed;
 }
 
 .hero-figure {
@@ -506,8 +499,8 @@ h3 {
   position: absolute;
   inset: 0;
   overflow: hidden;
-  /* The lower edge follows the front rim of the bin photo. */
-  clip-path: polygon(0 0, 100% 0, 100% 59%, 64% 59%, 50% 62%, 37% 63%, 0 63%);
+  /* Below the back rim, keep phones inside the mouth of the bin. */
+  clip-path: polygon(0 0, 100% 0, 100% 48%, 74% 48%, 72% 55%, 61% 59%, 43% 61%, 29% 57%, 26% 48%, 0 48%);
 }
 
 .falling-phones span {
@@ -540,7 +533,7 @@ h3 {
   }
   5%, 29% { opacity: 1; }
   16% {
-    top: 23%;
+    top: 18%;
     left: var(--end);
     transform: translate(-50%, -50%) rotate(8deg);
     animation-timing-function: ease-in;
@@ -1315,33 +1308,6 @@ h3 {
   font-size: 14px;
 }
 
-.paper-placeholder-link {
-  display: inline-flex;
-  flex: none;
-  min-height: 44px;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 16px;
-  border: 1px solid var(--blue);
-  border-radius: 0;
-  appearance: none;
-  background: var(--blue);
-  color: var(--white);
-  cursor: not-allowed;
-  font: inherit;
-  font-size: 14px;
-  font-weight: 650;
-}
-
-.site-nav .paper-placeholder-link {
-  min-height: 40px;
-  padding: 7px 10px;
-}
-
-.paper-placeholder-link:disabled {
-  opacity: 1;
-}
-
 .media-section {
   padding-block: clamp(72px, 9vw, 116px);
   background-color: var(--white);
@@ -1542,8 +1508,7 @@ h3 {
     gap: 16px;
   }
 
-  .site-nav a,
-  .site-nav .paper-placeholder-link {
+  .site-nav a {
     font-size: 16px;
   }
 
@@ -1635,8 +1600,7 @@ h3 {
     padding: 6px 0;
   }
 
-  .site-nav a,
-  .site-nav .paper-placeholder-link {
+  .site-nav a {
     font-size: 18px;
   }
 
