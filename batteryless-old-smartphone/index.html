@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#F4F6F3">
   <title>PhoneKintsugi | WSSL</title>
   <link rel="icon" href="assets/logo-wssl.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=paper-buttons-removed">
+  <link rel="stylesheet" href="style.css?v=github-project-link">
   <link rel="preload" as="image" href="assets/tree-node-3.png" fetchpriority="high" media="(min-width: 1001px)">
   <link rel="preload" as="image" href="assets/node-tree-new.png" fetchpriority="high" media="(max-width: 1000px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -279,7 +279,8 @@
               <p>This chart compares how long four phones take to start and how much energy they use. Both matter when a solar-powered phone needs to wake up and capture a photo on limited energy.</p>
               <p>The labeled boot times start at kernel launch. Hatched bars show the fixed bootloader time. Boot energy includes Bluetooth startup. Values marked ~ are estimates.</p>
             </figcaption>
-            <div class="boot-performance-image">
+            <p class="chart-scroll-hint">Swipe sideways to see the full chart.</p>
+            <div class="boot-performance-image" tabindex="0" role="group" aria-label="Scrollable Linux and Android startup chart">
               <img
                 src="assets/boot-comparison.png?v=high-resolution"
                 width="2400"
@@ -364,7 +365,8 @@
               </div>
             </div>
             <figure class="research-figure">
-              <div class="boot-performance-image">
+              <p class="chart-scroll-hint">Swipe sideways to see the full chart.</p>
+              <div class="boot-performance-image" tabindex="0" role="group" aria-label="Scrollable Galaxy S5 solar chart">
                 <img src="assets/research-figures/galaxy-s5-solar.png" width="1195" height="700" loading="lazy" decoding="async" alt="Three plots show solar-panel voltage, power above idle, and energy per wake during a six-hour Galaxy S5 experiment. Photo wakes recur every 301 seconds, with a median of 4.9 joules above idle per wake.">
               </div>
               <figcaption>Six-hour Galaxy S5 solar run. The shaded interval marks startup. Each recurring power spike marks a wake to take a photo. <a href="assets/research-figures/galaxy-s5-solar.png">Open full-size chart</a></figcaption>
