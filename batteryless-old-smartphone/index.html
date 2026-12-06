@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#F4F6F3">
   <title>PhoneKintsugi | WSSL</title>
   <link rel="icon" href="assets/logo-wssl.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=mobile-chart-scroll">
+  <link rel="stylesheet" href="style.css?v=github-project-link">
   <link rel="preload" as="image" href="assets/tree-node-3.png" fetchpriority="high" media="(min-width: 1001px)">
   <link rel="preload" as="image" href="assets/node-tree-new.png" fetchpriority="high" media="(max-width: 1000px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,9 +37,6 @@
         <a href="#prototypes">Hardware Design</a>
         <a href="#research">Research</a>
         <a href="#team">Team</a>
-        <button class="paper-placeholder-link" type="button" disabled aria-describedby="paper-placeholder-note">
-          Read paper <span aria-hidden="true">↗</span>
-        </button>
       </nav>
     </div>
   </header>
@@ -57,12 +54,12 @@
               <path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
-          <button class="hero-button hero-button-secondary" type="button" disabled>
+          <a class="hero-button hero-button-secondary" href="https://github.com/vpnguyencs/open_battery-free_old_phones" target="_blank" rel="noopener noreferrer">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.02c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.06-1.24-5.06-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.6 5.24-5.08 5.51.4.35.76 1.02.76 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/>
             </svg>
-            GitHub coming soon
-          </button>
+            View on GitHub
+          </a>
         </div>
       </div>
       <figure class="hero-figure" role="img" aria-label="A research prototype mounted on a tree, with a large solar panel above a smartphone and electronics."></figure>
@@ -87,15 +84,15 @@
                 <img src="assets/optimized/black-wastebasket.jpg" width="720" height="720" alt="" decoding="async">
               </div>
               <div class="falling-phones">
-                <span style="--delay: 0s; --start: 18%; --end: 45%; --tilt: -48deg"></span>
-                <span style="--delay: .6s; --start: 80%; --end: 57%; --tilt: 46deg"></span>
+                <span style="--delay: 0s; --start: 18%; --end: 47%; --tilt: -48deg"></span>
+                <span style="--delay: .6s; --start: 80%; --end: 53%; --tilt: 46deg"></span>
                 <span style="--delay: 1.2s; --start: 34%; --end: 50%; --tilt: -25deg"></span>
-                <span style="--delay: 1.8s; --start: 65%; --end: 47%; --tilt: 33deg"></span>
-                <span style="--delay: 2.4s; --start: 13%; --end: 42%; --tilt: -58deg"></span>
-                <span style="--delay: 3s; --start: 87%; --end: 54%; --tilt: 62deg"></span>
+                <span style="--delay: 1.8s; --start: 65%; --end: 49%; --tilt: 33deg"></span>
+                <span style="--delay: 2.4s; --start: 13%; --end: 46%; --tilt: -58deg"></span>
+                <span style="--delay: 3s; --start: 87%; --end: 52%; --tilt: 62deg"></span>
                 <span style="--delay: 3.6s; --start: 47%; --end: 51%; --tilt: -12deg"></span>
-                <span style="--delay: 4.2s; --start: 73%; --end: 60%; --tilt: 40deg"></span>
-                <span style="--delay: 4.8s; --start: 25%; --end: 46%; --tilt: -39deg"></span>
+                <span style="--delay: 4.2s; --start: 73%; --end: 54%; --tilt: 40deg"></span>
+                <span style="--delay: 4.8s; --start: 25%; --end: 48%; --tilt: -39deg"></span>
               </div>
             </div>
             <figcaption>
@@ -107,13 +104,13 @@
         </div>
         <div class="story-copy">
           <h3>The Opportunity</h3>
-          <p>With most smartphones replaced every 2–3 years and billions of IoT devices in use globally, the environmental and economic costs of short device lifespans are substantial.</p>
+          <p>Traditional environmental sensing systems often require dedicated hardware and regular maintenance, making large-scale deployments costly. Retired smartphones offer a promising alternative, combining high-resolution cameras, computing capabilities, and wireless connectivity in a single, readily available device.</p>
           <figure class="story-photo">
             <img src="assets/optimized/retired-smartphones.jpg" width="1200" height="783" loading="lazy" decoding="async" alt="A pile of retired smartphones with worn screens and colorful cases on a wooden table.">
             <figcaption>Retired smartphones. <a href="https://www.umass.edu/news/article/turning-old-smartphones-battery-free-biodegradable-ecosystem-monitors">Photo source: UMass Amherst</a></figcaption>
           </figure>
-          <p>This project addresses these concerns by integrating repurposed smartphones into real-world monitoring networks for tree phenotyping and river dynamics. Equipped with biocompatible, energy-harvesting phone cases, these smartphones operate without batteries or manual maintenance.</p>
-          <p>This work promotes the progress of science by extending the utility of existing devices, reducing infrastructure costs, and supporting environmental science through scalable, real-time data collection. The project also supports graduate and undergraduate research and encourages the reuse of computing resources in sustainable applications.</p>
+          <p>People frequently replace smartphones and discard or set aside older models, even when their cameras, processors, and wireless interfaces still work. Repurposing these devices gives that hardware a second use in environmental monitoring.</p>
+          <p>Our research explores how these devices can be repurposed into energy-efficient sensing nodes. Initial experiments with a Galaxy S5 demonstrate the feasibility of intermittent solar-powered operation without relying on the phone’s original battery.</p>
           <h3>Our Approach</h3>
           <p>The project develops models, algorithms, hardware platforms, and foundational methods for creating an ultra-long-lived, maintenance-free remote sensing platform for environmental applications. It focuses on transforming discarded smartphones into reusable, battery-free sensors equipped with custom-designed, energy-harvesting phone cases.</p>
           <p>These systems use capacitor-based energy storage to operate under intermittent power. The research includes the development of battery-free computing techniques, energy-aware scheduling strategies, and domain adaptation algorithms to support a wide range of smartphone models and environmental conditions.</p>
@@ -381,17 +378,6 @@
             <h3 id="paper-placeholder-title">Read our paper</h3>
             <p id="paper-placeholder-note">Paper link coming soon.</p>
           </div>
-          <button class="paper-placeholder-link" type="button" disabled aria-describedby="paper-placeholder-note">
-            Read paper <span aria-hidden="true">↗</span>
-          </button>
-        </section>
-        <section class="citation-card" id="cite" aria-labelledby="citation-title">
-          <h3 id="citation-title">Cite the paper</h3>
-          <div class="citation-preview">
-            <pre id="citation-status"><code>% BibTeX coming soon
-% The citation will be available once the preprint is posted on arXiv.</code></pre>
-            <button type="button" disabled aria-describedby="citation-status">Copy BibTeX</button>
-          </div>
         </section>
       </div>
     </section>
@@ -551,7 +537,7 @@
       <nav class="footer-links" aria-label="Organization links">
         <a href="https://www.cics.umass.edu/" target="_blank" rel="noopener noreferrer">WSSL</a>
         <a href="https://www.umass.edu/" target="_blank" rel="noopener noreferrer">UMass Amherst</a>
-        <a href="https://github.com/vpnguyencs/battery-free-old-smartphone" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/vpnguyencs/open_battery-free_old_phones" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </footer>
